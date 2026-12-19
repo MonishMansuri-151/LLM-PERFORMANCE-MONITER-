@@ -1,0 +1,2 @@
+googel-genai
+python-dotenv
